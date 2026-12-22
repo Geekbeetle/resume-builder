@@ -1,0 +1,38 @@
+.container{
+    display:flex;
+    align-items: stretch;
+    height: 100vh;
+}
+
+.form, .preview{
+background-color: bisque;
+border: 2px solid brown;
+flex:1;
+padding:20px;
+display: flex;
+flex-direction: column;
+}
+
+.form{
+    gap:10px;
+}
+
+.resume-header{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-left{
+    flex:1;
+}
+
+#pjob{
+    font-size: 24px;
+}
+
+.header-right{
+    flex:1;
+    text-align: right;
+    font-size: 20px;
+}
