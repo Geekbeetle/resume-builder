@@ -14,12 +14,43 @@
 
         <div class="form">
             <h3>FORM</h3>
-            <p>PERSONAL INFORMATION</p>
-            <input id="name" placeholder="Your Name">
-            <input id="number" placeholder="Phone Number">
-            <input id="email" placeholder="E-mail Address">
-            <input id="job" placeholder="Profession Title">
-            <input id="address" placeholder="Address">
+
+            <div class="personal-info">PERSONAL INFORMATION
+                <input id="name" placeholder="Your Name">
+                <input id="number" placeholder="Phone Number">
+                <input id="email" placeholder="E-mail Address">
+                <input id="job" placeholder="Profession Title">
+                <input id="address" placeholder="Address">
+            </div>
+
+            <div class="about-me">ABOUT ME
+                <input id="about-me" placeholder="Professional summary">
+            </div>
+
+            <div class="job-exp">JOB EXPEREINCE
+                <input id="company" placeholder="Company Name">
+                <input id="oldjob" placeholder="Job Role">
+                <input id="year" placeholder="Experience Year (ex: 2022-2025)">
+                <input id="exp-summary" placeholder="Experience summary">
+            </div>
+
+            <div class="education">EDUCATION
+                <input id="college" placeholder="Degree and Institute">
+            </div>
+
+            <div class="skills">SKILLS
+                <input id="skills" placeholder="Skills(comma-separated)">
+            </div>
+
+            <div class="certificate">CERTIFICATIONS AND REFERENCES
+                <input id="certificate" placeholder="Certifictions">
+                <input id="reference" placeholder="Reference Name and Email">
+            </div>
+
+            <div class="language">LANGUAGES
+                <input id="language" placeholder="Langauge">
+            </div>
+
         </div>
 
 
@@ -27,20 +58,58 @@
 
         <div class="preview">
             <h3>PREVIEW</h3>
-            <header class="resume-header">
+            <div class="paper">
 
-                <div class="header-left">
-                    <h1 id="pname">YOUR NAME</h1>
-                    <div id="pjob">Profession title</div>
+
+                <header class="resume-header">
+                    <div class="header-left">
+                        <h1 id="pname">YOUR NAME</h1>
+                        <div id="pjob">Profession title</div>
+                    </div>
+
+                    <div class="header-right">
+                        <div id="pnumber">Mobile number</div>
+                        <div id="pemail">E-mail</div>
+                        <div id="paddress">ADDRESS</div>
+                    </div>
+                </header>
+
+                <div class="section-heading">ABOUT ME</div>
+                <div class="body-ele">
+                    <div id="paboutme">about me </div>
+                </div>
+                
+                <div class="section-heading">JOB EXPEREINCE</div>
+                <div class="body-ele">
+                    <div class="job-top">
+                        <strong id="poldjob">JOB ROLE</strong>
+                        <span id="pyear">2022-2026</span>
+                    </div>
+                    <div id="pcompany">comany name</div>
+                    <div id="pexp-summary">write your summary of experience</div>
                 </div>
 
-                <div class="header-right">
-                    <div id="pnumber">Mobile number</div>
-                    <div id="pemail">E-mail</div>
-                    <div id="paddress">ADDRESS</div>
+                <div class="section-heading">SKILLS</div>
+                <div class="body-ele">
+                    <ul id="pskills">
+                        <li>Skill1</li>
+                        <li>Skill2</li>
+                        <li>skill3</li>
+                    </ul>
                 </div>
 
-            </header>
+                <div class="section-heading">CERTIFICATIONS</div>
+                <div class="body-ele">
+                    <div id="pcertificate">CERTIFICARTIONS</div>
+                </div>
+
+                <div class="section-heading">REFERENCES</div>
+                <div class="body-ele">
+                    <div id="preference">Refrence name and email</div>
+                </div>
+
+                
+            </div>
         </div>
 
 

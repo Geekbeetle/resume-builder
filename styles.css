@@ -1,26 +1,65 @@
+*{
+    box-sizing:border-box;
+}
+
+body{
+    margin:0;
+}
+
 .container{
+    gap:24px;
+    padding:72px;
     display:flex;
     align-items: stretch;
-    height: 100vh;
+    min-height: 100vh;
 }
 
-.form, .preview{
-background-color: bisque;
-border: 2px solid brown;
-flex:1;
-padding:20px;
-display: flex;
-flex-direction: column;
+.preview{
+    background-color: bisque;
+    border: 2px solid brown;
+    flex:1.4;
+    padding:20px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 12px;
 }
+
+
 
 .form{
-    gap:10px;
+    gap:30px;
+    background-color: bisque;
+    border: 2px solid brown;
+    flex:1;
+    padding:20px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 12px;
 }
+
+.personal-info, .about-me , .job-exp, .education, .skills, .certificate, .language{
+    display:flex;
+    flex-direction: column;
+    font-size: 18px;
+    gap: 4px;
+}
+
+.paper{
+    width:min(210mm,100%);
+    aspect-ratio: 210/297;
+    padding:10mm;
+    background-color: white;
+    border-radius: 12px;
+}
+
 
 .resume-header{
     display:flex;
     justify-content: space-between;
     align-items: center;
+    border-bottom: 3px solid black;
+    padding: 12px 0px 20px;
+    margin-bottom: 24px;
 }
 
 .header-left{
@@ -35,4 +74,27 @@ flex-direction: column;
     flex:1;
     text-align: right;
     font-size: 20px;
+}
+
+.section-heading{
+    font-weight: bold;
+    font-size:20px;
+    border-bottom: 2px solid gray;
+    padding-bottom: 8px;
+    margin: 48px 0px 18px;
+}
+
+.job-top{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-top: 8px 0px ;
+}
+
+.body-ele{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    font-size: 18px;
 }
