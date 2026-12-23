@@ -8,6 +8,16 @@
 </head>
 <body>
 
+    <nav>
+        <button type="button" id="new-resume">new resume</button>
+        <button type="button" id="save-resume">save resume</button>
+        <a href="saved.html">show saved resume</a>
+        <span id="save-status"></span>
+    </nav>
+
+    <button type="button" data-template="mordern">Mordern</button>
+    <button type="button" data-template="classic">Classic</button>
+
     <div class="container">
 
 
@@ -16,6 +26,7 @@
             <h3>FORM</h3>
 
             <div class="personal-info">PERSONAL INFORMATION
+                <input id="photo" type="file" accept="image/*">
                 <input id="name" placeholder="Your Name">
                 <input id="number" placeholder="Phone Number">
                 <input id="email" placeholder="E-mail Address">
@@ -58,62 +69,101 @@
 
         <div class="preview">
             <h3>PREVIEW</h3>
-            <div class="paper">
+            
+            <div class="paper template-classic" id="paper">
+
+ 
 
 
-                <header class="resume-header">
-                    <div class="header-left">
-                        <h1 id="pname">YOUR NAME</h1>
-                        <div id="pjob">Profession title</div>
+                <div class="main">
+
+                    <header class="resume-header">
+                        <div class="header-left">
+                            <h1 id="pname">YOUR NAME</h1>
+                            <div id="pjob">Profession title</div>
+                        </div>
+
+                        <div class="header-right">
+                            <div id="pnumber">Mobile number</div>
+                            <div id="pemail">E-mail</div>
+                            <div id="paddress">ADDRESS</div>
+                        </div>
+                    </header>                           
+
+                    <div class="section">
+                    <div class="section-heading">ABOUT ME</div>
+                    <div class="body-ele">
+                        <div id="pabout-me">about me </div>
+                    </div>
                     </div>
 
-                    <div class="header-right">
-                        <div id="pnumber">Mobile number</div>
-                        <div id="pemail">E-mail</div>
-                        <div id="paddress">ADDRESS</div>
+                    <div class="section">
+                    <div class="section-heading">JOB EXPEREINCE</div>
+                    <div class="body-ele">
+                        <div class="job-top">
+                            <strong id="pcompany">COMPANY</strong>
+                            <span id="pyear">2022-2026</span>
+                        </div>
+                        <div id="poldjob">Job role</div>
+                        <div id="pexp-summary">write your summary of experience</div>
                     </div>
-                </header>
-
-                <div class="section-heading">ABOUT ME</div>
-                <div class="body-ele">
-                    <div id="paboutme">about me </div>
-                </div>
-                
-                <div class="section-heading">JOB EXPEREINCE</div>
-                <div class="body-ele">
-                    <div class="job-top">
-                        <strong id="poldjob">JOB ROLE</strong>
-                        <span id="pyear">2022-2026</span>
                     </div>
-                    <div id="pcompany">comany name</div>
-                    <div id="pexp-summary">write your summary of experience</div>
+
+
+                    <div class="section">
+                    <div class="section-heading">CERTIFICATIONS</div>
+                    <div class="body-ele">
+                        <div id="pcertificate">CERTIFICARTIONS</div>
+                    </div>
+                    </div>
+
+
+
                 </div>
 
-                <div class="section-heading">SKILLS</div>
-                <div class="body-ele">
-                    <ul id="pskills">
-                        <li>Skill1</li>
-                        <li>Skill2</li>
-                        <li>skill3</li>
-                    </ul>
-                </div>
+                <div class="sidebar">
 
-                <div class="section-heading">CERTIFICATIONS</div>
-                <div class="body-ele">
-                    <div id="pcertificate">CERTIFICARTIONS</div>
-                </div>
+                    <img id="pphoto" src="pfp.jpg" alt="Profile Photo">
+                    <div class="section">
+                    <div class="section-heading">EDUCATION</div>
+                    <div class="body-ele">
+                        <div id="pcollege">Institue and degree</div>
+                     </div>
+                     </div>
 
-                <div class="section-heading">REFERENCES</div>
-                <div class="body-ele">
-                    <div id="preference">Refrence name and email</div>
-                </div>
+                     <div class="section">
+                     <div class="section-heading">SKILLS</div>
+                    <div class="body-ele">
+                        <ul id="pskills">
+                            <li>Skill1</li>
+                            <li>Skill2</li>
+                            <li>skill3</li>
+                        </ul>
+                    </div>
+                    </div>
 
-                
+                    <div class="section">
+                    <div class="section-heading">REFERENCES</div>
+                    <div class="body-ele">
+                        <div id="preference">Refrence name and email</div>
+                    </div>
+                    </div>
+
+                    <div class="section">
+                    <div class="section-heading">LANUGUAGE</div>
+                    <div class="body-ele">
+                        <div id="planguage" class="language-list">Languages</div>
+                    </div>                
+                    </div>    
+
+                </div>                
+
+
             </div>
         </div>
 
 
     </div>
-    
+ <script src="script.js"></script>   
 </body>
 </html>
