@@ -66,12 +66,22 @@ language_input.addEventListener("input", ()=> {
 const input_photo = document.querySelector("#photo");
 const preview_photo = document.querySelector("#pphoto");
 
+const saved_photo=localStorage.getItem('resumephoto');
+if(saved_photo) {preview_photo.src=saved_photo;}
+
 input_photo.addEventListener( "change", ()=> {
     const file = input_photo.files[0];
     if(!file) return;
 
-    preview_photo.src = URL.createObjectURL(file);
-})
+    const reader = new FileReader();
+
+    reader.addEventListener("load", ()=> {
+        preview_photo.src = reader.result;
+        localStorage.setItem('resumephoto',reader.result);
+
+    });
+    reader.readAsDataURL(file);
+});
 
 
 const paper = document.querySelector("#paper");
@@ -79,4 +89,34 @@ document.querySelectorAll("[data-template]").forEach(button =>{
     button.addEventListener("click", ()=>{
         paper.className = `paper template-${button.dataset.template}`;
     });
+});
+
+
+const fieldIDs = ["name", "number", "email", "job", "address",
+  "about-me", "company", "oldjob", "year", "exp-summary",
+  "college", "certificate", "reference", "language", "skills"];
+
+function saveresume(){
+    const resume = {};
+
+    fieldIDs.forEach( id => {
+        const field = document.getElementById(id);
+        if(field) resume[id] = field.value;
+    });
+
+    localStorage.setItem("resumedata", JSON.stringify(resume));
+}
+
+fieldIDs.forEach(id => {
+    document.getElementById(id)?.addEventListener("input",saveresume);
+});
+
+const savedResume = JSON.parse(localStorage.getItem("resumedata") || "{}");
+
+fieldIDs.forEach(id => {
+  const field = document.getElementById(id);
+  if (field && savedResume[id] !== undefined) {
+    field.value = savedResume[id];
+    field.dispatchEvent(new Event("input", { bubbles: true }));
+  }
 });
