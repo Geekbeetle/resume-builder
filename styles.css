@@ -52,6 +52,9 @@ body{
     padding-top: 0;
     background-color: white;
     border-radius: 12px;
+    --accent-color: #246887;
+   --resume-font: Georgia, serif;
+   font-family: var(--resume-font);
 }
 
 .template-mordern.paper{
@@ -122,6 +125,7 @@ body{
     background-color: #246887;
     color:white;
     padding: 20px;
+    background-color: var(--accent-color);
 }
 
 .template-mordern #pphoto{
@@ -148,4 +152,51 @@ body{
     border : 4px solid salmon;
     border-radius: 16px;
     max-width: 100%;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 24px;
+  background: #6e3a3a;
+}
+
+button {
+  padding: 12px 22px;
+  border: 2px solid #334155;
+  border-radius: 12px;
+  background: #1e293b;
+  color: #e2e8f0;
+  font: 700 16px Arial, sans-serif;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  background: #334155;
+}
+
+#save-resume {
+  border-color: #fbbf24;
+  background: linear-gradient(135deg, #fbbf24, #f59e0b);
+  color: #111827;
+}
+
+#new-resume {
+  border-color: #fbbf24;
+  background: linear-gradient(135deg, #fbbf24, #f59e0b);
+  color: #111827;
+}
+
+nav a {
+  color: #FFF1DE;
+  font: 600 16px Arial, sans-serif;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: white;
+  text-decoration: underline;
 }

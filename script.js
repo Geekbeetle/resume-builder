@@ -120,3 +120,23 @@ fieldIDs.forEach(id => {
     field.dispatchEvent(new Event("input", { bubbles: true }));
   }
 });
+
+
+const accentPicker = document.querySelector("#picker");
+const fontPicker = document.querySelector("#font");
+
+function applyCustomization() {
+  paper.style.setProperty("--accent-color", accentPicker.value);
+  paper.style.setProperty("--resume-font", fontPicker.value);
+
+  localStorage.setItem("resumeAccent", accentPicker.value);
+  localStorage.setItem("resumeFont", fontPicker.value);
+}
+
+accentPicker.value = localStorage.getItem("resumeAccent") || "#246887";
+fontPicker.value = localStorage.getItem("resumeFont") || "Georgia, serif";
+
+applyCustomization();
+
+accentPicker.addEventListener("input", applyCustomization);
+fontPicker.addEventListener("change", applyCustomization);
